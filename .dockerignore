@@ -1,0 +1,26 @@
+.git
+.gitignore
+.superpowers
+.editorconfig
+.gitattributes
+.env
+.env.*
+bin
+dist
+tmp
+.tmp
+coverage
+*.log
+*.out
+*.pid
+docker-compose.yml
+docker-compose.override.yml
+docs
+
+# Keep host dependencies and build output out of the production image context.
+web/node_modules
+web/dist
+web/.env
+web/.env.*
+config
+.local-data
